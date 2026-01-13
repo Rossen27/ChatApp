@@ -1,0 +1,50 @@
+{
+  "compilerOptions": {
+    /* 語言目標：可以拉高一點，讓輸出 JS 比較現代 */
+    "target": "ES2020",
+
+    /* 模組系統：Node + ts-node 常用 CJS */
+    "module": "commonjs",
+
+    /* 模組解析：建議加上，避免未來 TS 預設變動 */
+    "moduleResolution": "node",
+
+    /* 根目錄和輸出目錄 */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* 基礎路徑 */
+    "baseUrl": "./src",
+    "paths": {
+      "*": ["*", "../node_modules/*"]
+    },
+
+    /* Decorators 相關（你已經加了，保留即可） */
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    /* 互通性設定：讓 import CJS 套件更舒服 */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+
+    /* 型別檢查：看你目前舒適度 */
+    "strict": false,
+    // 如果你之後想變嚴格，可以改成：
+    // "strict": true,
+
+    /* 型別聲明 */
+    "declaration": true,
+    "declarationMap": true,
+
+    /* 效能優化 */
+    "skipLibCheck": true
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
